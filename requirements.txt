@@ -1,0 +1,26 @@
+# Core data processing
+numpy
+pandas
+pyarrow
+
+# Database
+psycopg[binary]
+python-dotenv
+
+# Streaming
+kafka-python
+
+# Backend API
+fastapi
+uvicorn[standard]
+prometheus-fastapi-instrumentator
+
+# Dashboard
+streamlit
+requests
+
+# Distributed processing
+pyspark
+
+# Development
+pytest

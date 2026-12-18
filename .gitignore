@@ -1,0 +1,44 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Market datasets and generated data
+data/raw/
+data/processed/
+data/lake/
+
+# Logs and temporary files
+*.log
+logs/
+airflow/logs/
+temp/
+tmp/
+
+# Spark and database temporary files
+spark-warehouse/
+metastore_db/
+*.db
+
+# Build artifacts
+build/
+dist/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
